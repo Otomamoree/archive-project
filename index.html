@@ -3,39 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <title>Архив / индекс</title>
+  <title>Архив записей</title>
   <style>
-    :root { color-scheme: dark; --bg:#090b0d; --panel:#101418; --line:#283139; --text:#cbd2d8; --muted:#78838d; --accent:#a7b8a5; }
-    * { box-sizing: border-box; }
-    body { margin:0; background:var(--bg); color:var(--text); font:15px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace; }
-    main { width:min(760px, calc(100% - 36px)); margin:10vh auto; }
-    .top { color:var(--muted); font-size:12px; letter-spacing:.12em; text-transform:uppercase; }
-    h1 { font-size:clamp(25px,5vw,38px); font-weight:500; margin:18px 0 6px; }
-    .sub { color:var(--muted); margin:0 0 34px; }
-    .panel { border:1px solid var(--line); background:var(--panel); padding:22px; }
-    .row { display:flex; justify-content:space-between; gap:16px; padding:13px 0; border-bottom:1px solid var(--line); }
-    .row:last-child { border-bottom:0; }
-    a { color:var(--accent); text-decoration:none; }
-    a:hover { text-decoration:underline; }
-    .meta { color:var(--muted); font-size:12px; white-space:nowrap; }
-    footer { margin-top:28px; color:#59636c; font-size:11px; }
-    .status { display:inline-block; border:1px solid #39443e; color:var(--accent); padding:2px 7px; font-size:11px; margin-top:20px; }
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; min-height: 100vh; background: #101114; color: #d8d8dc;
+      font: 16px/1.6 Georgia, "Times New Roman", serif;
+      display: grid; place-items: center; padding: 24px; box-sizing: border-box;
+    }
+    main { width: min(620px, 100%); border: 1px solid #34363d; padding: 32px; background: #15171b; }
+    h1 { font-size: 1.5rem; font-weight: normal; letter-spacing: .08em; margin-top: 0; }
+    p { color: #a9abb3; }
+    a { color: #d6d0b8; text-decoration: underline; text-underline-offset: 4px; }
+    .meta { margin-top: 36px; color: #656873; font: 12px/1.5 monospace; }
   </style>
 </head>
 <body>
   <main>
-    <div class="top">СИСТЕМА ХРАНЕНИЯ / ЛОКАЛЬНЫЙ ИНДЕКС</div>
     <h1>Архив записей</h1>
-    <p class="sub">Индекс неполон. Некоторые материалы могли быть перемещены.</p>
-    <section class="panel" aria-label="Список файлов">
-      <div class="row">
-        <a href="fragment_01.txt">fragment_01.txt</a>
-        <span class="meta">текстовый файл</span>
-      </div>
-    </section>
-    <div class="status">1 ЗАПИСЬ ДОСТУПНА</div>
-    <footer>Индекс обновлён: данные о времени последней синхронизации отсутствуют.</footer>
+    <p>Доступные материалы:</p>
+    <ul>
+      <li><a href="fragment_01.txt">fragment_01.txt</a></li>
+    </ul>
+    <div class="meta">Индекс сохранён. Содержимое не проверялось.</div>
   </main>
-</body>
+  <!-- резервная запись: records/fragment_02.txt -->\n</body>
 </html>
